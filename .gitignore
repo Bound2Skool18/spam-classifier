@@ -1,0 +1,29 @@
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+.env/
+
+# Model artifacts (optional large)
+spam_classifier_model.keras
+spam_classifier_int_model.keras
+spam_classifier_savedmodel/
+spam_classifier_int_savedmodel/
+*.tflite
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+
+# Coverage / test
+.coverage
+htmlcov/

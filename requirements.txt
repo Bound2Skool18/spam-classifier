@@ -1,0 +1,20 @@
+# Core runtime (pinned for reproducibility)
+tensorflow==2.20.0
+pandas==2.3.3
+scikit-learn==1.7.2
+numpy==2.3.4
+
+# Optional (uncomment if you add tests / coverage tooling)
+# pytest==8.3.2
+# pytest-cov==5.0.0
+
+# NOTE: If upgrading TensorFlow, re-test TFLite conversions and adjust code accordingly.
+
+
+cd /Users/sharo2/Downloads/spam-classifier
+git init
+git add .
+git commit -m "Initial publish: spam classifier"
+#brew install gh         # if gh not installed
+gh auth login
+gh repo create Bound2Skool18/spam-classifier --public --source=. --remote=origin --push
